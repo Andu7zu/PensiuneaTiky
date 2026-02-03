@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pensiunea Tiky (Casa Tiky) - Spacious holiday apartments in Timișoara, Romania. Clean, quiet accommodation with parking. Rated 4.4/5 by 127 guests.">
+    <meta name="keywords" content="pensiunea tiky, casa tiky, timisoara accommodation, holiday apartment timisoara, guesthouse romania">
+    <title>Pensiunea Tiky | Holiday Apartments in Timișoara, Romania</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>Pensiunea Tiky</h1>
+                    <span class="logo-subtitle">Casa Tiky</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" data-en="Home" data-ro="Acasă">Home</a></li>
+                    <li><a href="#about" data-en="About" data-ro="Despre Noi">About</a></li>
+                    <li><a href="#apartments" data-en="Apartments" data-ro="Apartamente">Apartments</a></li>
+                    <li><a href="#gallery" data-en="Gallery" data-ro="Galerie">Gallery</a></li>
+                    <li><a href="#location" data-en="Location" data-ro="Locație">Location</a></li>
+                    <li><a href="#reviews" data-en="Reviews" data-ro="Recenzii">Reviews</a></li>
+                    <li><a href="#contact" data-en="Contact" data-ro="Contact">Contact</a></li>
+                </ul>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en" title="English">
+                        <span class="flag">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="24" height="12">
+                                <clipPath id="t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+                                <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+                                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                                <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/>
+                                <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+                                <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+                            </svg>
+                        </span>
+                        <span class="lang-code">EN</span>
+                    </button>
+                    <button class="lang-btn" data-lang="ro" title="Română">
+                        <span class="flag">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 2" width="24" height="16">
+                                <rect width="1" height="2" fill="#002B7F"/>
+                                <rect width="1" height="2" x="1" fill="#FCD116"/>
+                                <rect width="1" height="2" x="2" fill="#CE1126"/>
+                            </svg>
+                        </span>
+                        <span class="lang-code">RO</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title" data-en="Welcome to Pensiunea Tiky" data-ro="Bun venit la Pensiunea Tiky">Welcome to Pensiunea Tiky</h2>
+                <p class="hero-subtitle" data-en="Spacious, Comfortable Apartments in the Heart of Timișoara" data-ro="Apartamente Spațioase și Confortabile în Inima Timișoarei">Spacious, Comfortable Apartments in the Heart of Timișoara</p>
+                <div class="rating-badge">
+                    <div class="stars">★★★★☆</div>
+                    <span class="rating-text"><strong>4.4/5</strong> <span data-en="from 127 Google reviews" data-ro="din 127 recenzii Google">from 127 Google reviews</span></span>
+                </div>
+                <div class="hero-cta">
+                    <a href="tel:+40786158562" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span data-en="Call to Check Availability" data-ro="Sunați pentru Disponibilitate">Call to Check Availability</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary" data-en="Book Your Stay" data-ro="Rezervă Sejurul">Book Your Stay</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="About Casa Tiky" data-ro="Despre Casa Tiky">About Casa Tiky</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead" data-en="Casa Tiky is a friendly guesthouse offering spacious, practical apartments in a quiet area of Timișoara." data-ro="Casa Tiky este o pensiune primitoare ce oferă apartamente spațioase și practice într-o zonă liniștită a Timișoarei.">Casa Tiky is a friendly guesthouse offering spacious, practical apartments in a quiet area of Timișoara.</p>
+                    <p data-en="We provide clean, comfortable accommodation that's perfect for families, groups, and travelers looking for a peaceful place to stay with easy access to the city. Our apartments are designed for short and medium-term stays, with all the essential amenities you need." data-ro="Oferim cazare curată și confortabilă, perfectă pentru familii, grupuri și călători care caută un loc liniștit de cazare cu acces ușor la oraș. Apartamentele noastre sunt destinate sejururilor pe termen scurt și mediu, cu toate facilitățile esențiale de care aveți nevoie.">We provide clean, comfortable accommodation that's perfect for families, groups, and travelers looking for a peaceful place to stay with easy access to the city. Our apartments are designed for short and medium-term stays, with all the essential amenities you need.</p>
+                    <p data-en="Whether you're visiting Timișoara for work, sightseeing, or a family holiday, Casa Tiky offers a welcoming home base with parking, a quiet courtyard, and honest, reliable service." data-ro="Fie că vizitați Timișoara pentru muncă, turism sau o vacanță în familie, Casa Tiky oferă o bază primitoare cu parcare, curte liniștită și servicii oneste și de încredere.">Whether you're visiting Timișoara for work, sightseeing, or a family holiday, Casa Tiky offers a welcoming home base with parking, a quiet courtyard, and honest, reliable service.</p>
+                    
+                    <div class="highlights-grid">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🏠</div>
+                            <h3 data-en="Spacious Apartments" data-ro="Apartamente Spațioase">Spacious Apartments</h3>
+                            <p data-en="Generous living space ideal for families and groups" data-ro="Spațiu generos de locuit, ideal pentru familii și grupuri">Generous living space ideal for families and groups</p>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🚗</div>
+                            <h3 data-en="Parking Available" data-ro="Parcare Disponibilă">Parking Available</h3>
+                            <p data-en="Convenient parking right in front of the property" data-ro="Parcare convenabilă chiar în fața proprietății">Convenient parking right in front of the property</p>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">🌳</div>
+                            <h3 data-en="Quiet Location" data-ro="Locație Liniștită">Quiet Location</h3>
+                            <p data-en="Peaceful courtyard setting away from city noise" data-ro="Curte liniștită, departe de zgomotul orașului">Peaceful courtyard setting away from city noise</p>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">✨</div>
+                            <h3 data-en="Clean & Practical" data-ro="Curat & Practic">Clean & Practical</h3>
+                            <p data-en="Well-maintained, comfortable accommodation" data-ro="Cazare bine întreținută și confortabilă">Well-maintained, comfortable accommodation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apartments & Facilities -->
+    <section class="section section-alt" id="apartments">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Apartments & Facilities" data-ro="Apartamente & Facilități">Apartments & Facilities</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="apartments-content">
+                <p class="section-intro" data-en="Our apartments are designed with your comfort in mind. Each unit provides everything you need for a comfortable stay in Timișoara." data-ro="Apartamentele noastre sunt concepute având în vedere confortul dumneavoastră. Fiecare unitate oferă tot ce aveți nevoie pentru un sejur confortabil în Timișoara.">Our apartments are designed with your comfort in mind. Each unit provides everything you need for a comfortable stay in Timișoara.</p>
+                
+                <div class="apartment-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🛏️</div>
+                        <h3 data-en="2 Bedrooms" data-ro="2 Dormitoare">2 Bedrooms</h3>
+                        <p data-en="Comfortable sleeping arrangements for families and groups" data-ro="Aranjamente confortabile de dormit pentru familii și grupuri">Comfortable sleeping arrangements for families and groups</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚿</div>
+                        <h3 data-en="2 Bathrooms" data-ro="2 Băi">2 Bathrooms</h3>
+                        <p data-en="Modern bathrooms with showers for added convenience" data-ro="Băi moderne cu dușuri pentru confort sporit">Modern bathrooms with showers for added convenience</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">❄️</div>
+                        <h3 data-en="Air Conditioning" data-ro="Aer Condiționat">Air Conditioning</h3>
+                        <p data-en="Stay cool during warm summer months" data-ro="Răcoriți-vă în lunile calde de vară">Stay cool during warm summer months</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🍴</div>
+                        <h3 data-en="Kitchen Facilities" data-ro="Facilități Bucătărie">Kitchen Facilities</h3>
+                        <p data-en="Fridge and basic amenities for self-catering" data-ro="Frigider și facilități de bază pentru autoservire">Fridge and basic amenities for self-catering</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📺</div>
+                        <h3 data-en="Living Area" data-ro="Zona de Zi">Living Area</h3>
+                        <p data-en="Spacious common area to relax and unwind" data-ro="Zonă comună spațioasă pentru relaxare">Spacious common area to relax and unwind</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🧹</div>
+                        <h3 data-en="Regular Cleaning" data-ro="Curățenie Regulată">Regular Cleaning</h3>
+                        <p data-en="Clean, well-maintained spaces throughout your stay" data-ro="Spații curate și bine întreținute pe tot parcursul sejurului">Clean, well-maintained spaces throughout your stay</p>
+                    </div>
+                </div>
+
+                <div class="cta-box">
+                    <h3 data-en="Ready to Book Your Stay?" data-ro="Gata să Rezervați?">Ready to Book Your Stay?</h3>
+                    <p data-en="Call us directly to check availability and reserve your apartment" data-ro="Sunați-ne direct pentru a verifica disponibilitatea și a rezerva apartamentul">Call us directly to check availability and reserve your apartment</p>
+                    <a href="tel:+40786158562" class="btn btn-primary">+40 786 158 562</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Gallery" data-ro="Galerie">Gallery</h2>
+                <div class="title-underline"></div>
+            </div>
+            <p class="section-intro" data-en="Take a look at our comfortable apartments and welcoming property" data-ro="Aruncați o privire asupra apartamentelor noastre confortabile și a proprietății primitoare">Take a look at our comfortable apartments and welcoming property</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🛏️</span>
+                        <p data-en="Bedroom" data-ro="Dormitor">Bedroom</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🛋️</span>
+                        <p data-en="Living Room" data-ro="Sufragerie">Living Room</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🚿</span>
+                        <p data-en="Bathroom" data-ro="Baie">Bathroom</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🏠</span>
+                        <p data-en="Exterior" data-ro="Exterior">Exterior</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🌳</span>
+                        <p data-en="Courtyard" data-ro="Curte">Courtyard</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🚗</span>
+                        <p data-en="Parking Area" data-ro="Zonă Parcare">Parking Area</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-note">
+                <p><em data-en="Photos coming soon. Contact us to learn more about our apartments." data-ro="Fotografii disponibile în curând. Contactați-ne pentru a afla mai multe despre apartamentele noastre.">Photos coming soon. Contact us to learn more about our apartments.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section section-alt" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Location" data-ro="Locație">Location</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3 data-en="Address" data-ro="Adresă">Address</h3>
+                        <p><strong>Pensiunea Tiky</strong><br>
+                        Strada Dunărea 16<br>
+                        300402, Timișoara<br>
+                        Romania</p>
+                        <p class="plus-code"><strong>Plus Code:</strong> Q634+85 Timișoara</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3 data-en="Getting Here" data-ro="Cum Ajungeți">Getting Here</h3>
+                        <p data-en="Our guesthouse is located in a quiet residential area with easy access to Timișoara's main attractions. Parking is available directly in front of the property." data-ro="Pensiunea noastră este situată într-o zonă rezidențială liniștită, cu acces ușor la principalele atracții ale Timișoarei. Parcarea este disponibilă direct în fața proprietății.">Our guesthouse is located in a quiet residential area with easy access to Timișoara's main attractions. Parking is available directly in front of the property.</p>
+                        <a href="https://www.google.com/maps/place/Pensiunea+Tiky/@45.75336769999999,21.205425599999998,17z" target="_blank" rel="noopener" class="btn btn-outline" data-en="Get Directions" data-ro="Obține Indicații">Get Directions</a>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3 data-en="Nearby Attractions" data-ro="Atracții Apropiate">Nearby Attractions</h3>
+                        <ul class="nearby-list">
+                            <li>🎠 <strong>Unicorn Caffe</strong> – <span data-en="Children's Amusement Centre (on-site/nearby)" data-ro="Centru de Distracții pentru Copii (în apropiere)">Children's Amusement Centre (on-site/nearby)</span></li>
+                            <li>🏛️ <strong data-en="Timișoara City Center" data-ro="Centrul Timișoarei">Timișoara City Center</strong> – <span data-en="Easy access to shops, restaurants, and sights" data-ro="Acces ușor la magazine, restaurante și atracții">Easy access to shops, restaurants, and sights</span></li>
+                            <li>🚌 <strong data-en="Public Transport" data-ro="Transport Public">Public Transport</strong> – <span data-en="Well connected to the city" data-ro="Bine conectat la oraș">Well connected to the city</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2783.889174685245!2d21.205425599999998!3d45.75336769999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47455d64217e44c1%3A0x6f8cda8b99fd29ef!2sPensiunea%20Tiky!5e0!3m2!1sen!2sro!4v1770068507829!5m2!1sen!2sro" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Guest Reviews" data-ro="Recenzii Oaspeți">Guest Reviews</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="reviews-content">
+                <div class="reviews-summary">
+                    <div class="rating-large">
+                        <div class="rating-number">4.4</div>
+                        <div class="rating-stars">★★★★☆</div>
+                        <div class="rating-details" data-en="Based on 127 Google reviews" data-ro="Bazat pe 127 recenzii Google">Based on 127 Google reviews</div>
+                    </div>
+                    <p class="reviews-text" data-en="Our guests appreciate the spacious apartments, clean facilities, and quiet location. We're proud to maintain a strong rating based on honest feedback from real visitors." data-ro="Oaspeții noștri apreciază apartamentele spațioase, facilitățile curate și locația liniștită. Suntem mândri să menținem o evaluare puternică bazată pe feedback-ul onest de la vizitatori reali.">Our guests appreciate the spacious apartments, clean facilities, and quiet location. We're proud to maintain a strong rating based on honest feedback from real visitors.</p>
+                    <a href="https://www.google.com/maps/place/Pensiunea+Tiky/@45.75336769999999,21.205425599999998,17z" target="_blank" rel="noopener" class="btn btn-outline" data-en="Read Reviews on Google" data-ro="Citiți Recenziile pe Google">Read Reviews on Google</a>
+                </div>
+                
+                <div class="review-highlights">
+                    <h3 data-en="What Guests Say" data-ro="Ce Spun Oaspeții">What Guests Say</h3>
+                    <div class="highlight-tags">
+                        <span class="tag" data-en="Spacious rooms" data-ro="Camere spațioase">Spacious rooms</span>
+                        <span class="tag" data-en="Clean accommodation" data-ro="Cazare curată">Clean accommodation</span>
+                        <span class="tag" data-en="Quiet location" data-ro="Locație liniștită">Quiet location</span>
+                        <span class="tag" data-en="Good parking" data-ro="Parcare bună">Good parking</span>
+                        <span class="tag" data-en="Friendly service" data-ro="Servicii prietenoase">Friendly service</span>
+                        <span class="tag" data-en="Good value" data-ro="Raport calitate-preț">Good value</span>
+                        <span class="tag" data-en="Family-friendly" data-ro="Prietenos cu familiile">Family-friendly</span>
+                        <span class="tag" data-en="Practical amenities" data-ro="Facilități practice">Practical amenities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Contact & Booking" data-ro="Contact & Rezervări">Contact & Booking</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-intro">
+                    <p class="lead" data-en="Ready to book your stay at Casa Tiky? We're here to help." data-ro="Gata să rezervați sejurul la Casa Tiky? Suntem aici să vă ajutăm.">Ready to book your stay at Casa Tiky? We're here to help.</p>
+                    <p data-en="Call us directly to check availability, ask questions, or make a reservation. We're happy to provide more information about our apartments and help you plan your visit to Timișoara." data-ro="Sunați-ne direct pentru a verifica disponibilitatea, pentru a pune întrebări sau pentru a face o rezervare. Suntem bucuroși să vă oferim mai multe informații despre apartamentele noastre și să vă ajutăm să planificați vizita în Timișoara.">Call us directly to check availability, ask questions, or make a reservation. We're happy to provide more information about our apartments and help you plan your visit to Timișoara.</p>
+                </div>
+                
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3 data-en="Phone" data-ro="Telefon">Phone</h3>
+                        <p><a href="tel:+40786158562" class="contact-link">+40 786 158 562</a></p>
+                        <p class="contact-hint" data-en="Call us for immediate assistance" data-ro="Sunați-ne pentru asistență imediată">Call us for immediate assistance</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3 data-en="Address" data-ro="Adresă">Address</h3>
+                        <p>Strada Dunărea 16<br>
+                        300402, Timișoara<br>
+                        Romania</p>
+                        <p class="contact-hint" data-en="Parking available on-site" data-ro="Parcare disponibilă la fața locului">Parking available on-site</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">🕐</div>
+                        <h3 data-en="Availability" data-ro="Disponibilitate">Availability</h3>
+                        <p data-en="Contact us anytime to check if we have rooms available for your dates" data-ro="Contactați-ne oricând pentru a verifica dacă avem camere disponibile pentru datele dumneavoastră">Contact us anytime to check if we have rooms available for your dates</p>
+                        <p class="contact-hint" data-en="We respond quickly to inquiries" data-ro="Răspundem rapid la solicitări">We respond quickly to inquiries</p>
+                    </div>
+                </div>
+                
+                <div class="final-cta">
+                    <h3 data-en="Book Your Comfortable Stay Today" data-ro="Rezervați Sejurul Confortabil Astăzi">Book Your Comfortable Stay Today</h3>
+                    <p data-en="Call now to reserve your spacious apartment in Timișoara" data-ro="Sunați acum pentru a rezerva apartamentul spațios în Timișoara">Call now to reserve your spacious apartment in Timișoara</p>
+                    <a href="tel:+40786158562" class="btn btn-primary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        +40 786 158 562
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pensiunea Tiky</h3>
+                    <p>Casa Tiky</p>
+                    <p class="footer-rating">★★★★☆ 4.4/5 (<span data-en="127 reviews" data-ro="127 recenzii">127 reviews</span>)</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><a href="tel:+40786158562">+40 786 158 562</a></p>
+                    <p>Strada Dunărea 16<br>Timișoara, Romania</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-ro="Link-uri Rapide">Quick Links</h4>
+                    <ul>
+                        <li><a href="#about" data-en="About" data-ro="Despre Noi">About</a></li>
+                        <li><a href="#apartments" data-en="Apartments" data-ro="Apartamente">Apartments</a></li>
+                        <li><a href="#location" data-en="Location" data-ro="Locație">Location</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pensiunea Tiky. <span data-en="All rights reserved." data-ro="Toate drepturile rezervate.">All rights reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
